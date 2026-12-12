@@ -1,0 +1,28 @@
+Package: LPAKSVR
+Type: Package
+Title: Lag-Weighted Phase-Augmented Kernel Support Vector Regression
+        for Time Series
+Version: 0.1.0
+Authors@R: 
+    person("Pankaj", "Das", email = "pankaj.iasri@gmail.com",
+           role = c("aut", "cre"),comment = c(ORCID = "0000-0003-1672-2502"))
+Maintainer: Pankaj Das <pankaj.iasri@gmail.com>
+Description: Epsilon-insensitive support vector regression for time-series
+    forecasting with a proposed lag-weighted phase-augmented kernel (LPAK),
+    alongside linear, polynomial, Gaussian radial basis function and Laplacian
+    kernels. The package provides a dual quadratic-programming solver, lag
+    construction, rolling-origin hyper-parameter tuning with an equal tuning
+    budget per kernel, naive, drift and autoregressive benchmarks, forecast
+    accuracy metrics for training and test sets, and Diebold-Mariano tests.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: graphics, parallel, quadprog, stats
+Suggests: readxl, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-17 12:06:56 UTC; IASRI
+Author: Pankaj Das [aut, cre] (ORCID: <https://orcid.org/0000-0003-1672-2502>)
+Repository: CRAN
+Date/Publication: 2026-12-12 08:50:02 UTC
